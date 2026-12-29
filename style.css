@@ -712,3 +712,12 @@ a:focus-visible, button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+.map-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  letter-spacing: 0.12em;
+  color: var(--amber);
+  margin-top: 1rem;
+  margin-bottom: -0.5rem;
+}
