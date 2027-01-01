@@ -500,6 +500,23 @@
   </button>
 </div>
 
+<!-- ============ POPUP AÑO NUEVO ============ -->
+<dialog class="newyear" id="newYear" aria-labelledby="newYearTitle">
+  <canvas class="newyear-canvas" id="newYearCanvas" aria-hidden="true"></canvas>
+  <div class="newyear-card">
+    <button class="newyear-close" id="newYearClose" aria-label="Cerrar saludo">
+      <i data-feather="x"></i>
+    </button>
+    <p class="coord-label newyear-eyebrow">JBC AREQUIPA TE DESEA</p>
+    <h2 class="newyear-title" id="newYearTitle">¡Feliz Año Nuevo <span id="newYearNumber"></span>!</h2>
+    <blockquote class="newyear-versicle">
+      <p>«El Señor te bendiga y te guarde.»</p>
+      <cite class="coord-label versicle-ref">Nm 6, 24</cite>
+    </blockquote>
+    <button class="btn-primary" id="newYearOk" autofocus>¡Gracias!</button>
+  </div>
+</dialog>
+
 <script src="main.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
